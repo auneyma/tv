@@ -30,7 +30,7 @@
 {"name": "雪梨","key": "AppPtbXpguo","type": 3,"api": "csp_AppPtbAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Xpguo"},
 {"name": "梦栖｜4K","key": "AppMq","type": 3,"api": "csp_AppMqAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
 {"name": "杜北","key": "Dubk","type": 3,"api": "csp_DubkAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Dubk"},
-{"key": "咕噜","name": "咕噜","type": 3,"api": "./py/咕噜1080p.py"},
+{"key": "咕噜","name": "咕噜","type": 3,"api": "./py/咕噜.py"},
 {"key": "初见影视","name": "初见影视","type": 3,"api": "./py/初见影视.py"},
 
 //秒播
