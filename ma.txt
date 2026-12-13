@@ -30,8 +30,6 @@
 {"name": "雪梨","key": "AppPtbXpguo","type": 3,"api": "csp_AppPtbAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Xpguo"},
 {"name": "梦栖｜4K","key": "AppMq","type": 3,"api": "csp_AppMqAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
 {"name": "杜北","key": "Dubk","type": 3,"api": "csp_DubkAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Dubk"},
-{"key": "咕噜","name": "咕噜","type": 3,"api": "./py/咕噜.py"},
-{"key": "初见影视","name": "初见影视","type": 3,"api": "./py/初见影视.py"},
 
 //秒播
 {"name": "韩剧","key": "Hxq","type": 3,"api": "csp_HxqAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
@@ -39,6 +37,22 @@
 {"name": "金牌","key": "JinPai","type": 3,"api": "csp_JinPaiAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
 {"name": "厂长","key": "Czzy","type": 3,"api": "csp_CzzyAmns","searchable": 1,"quickSearch": 1,"changeable": 0,"ext": "Czzy"},
 {"name": "秋天","key": "NewGrV2","type": 3,"api": "csp_NewGrV2Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "NewGrV2"},
+
+//PY
+{"key": "咕噜","name": "咕噜｜PY","type": 3,"api": "./py/咕噜.py"},
+{"key": "咕咕PY","name": "可可龟｜PY","type": 3,"api": "./js/咕噜电影.js","filterable": 1,"quickSearch": 1,"searchable": 1,"switchable": 1},
+{"key": "山楂PY","name": "山楂｜PY","type": 3,"api": "./py/山楂4K.py"},
+{"key": "橘汁4k","name": "橘汁｜PY","type": 3,"api": "./py/橘汁视频4K.py","searchable": 1,"changeable": 1,"quickSearch": 1,"filterable": 1},
+{"key": "猴子PY","name": "猴子｜PY","type": 3,"api": "./py/大马猴.py"},
+
+
+{"key": "咕噜PY","name": "咕噜咕噜｜PY","type": 3,"api": "./py/咕噜咕噜.py"},
+{"key": "懂片PY","name": "懂片｜PY","type": 3,"api": "./py/懂片帝.py"},
+{"key": "米诺PY","name": "米诺｜PY","type": 3,"api": "./py/米诺.py"},
+{"key": "SOTVLA","name": "瓦索｜PY","type": 3,"api": "./py/SOTVLA.py","searchable": 1,"quickSearch": 0,"filterable": 0,"ext": ""},
+{"key": "乐享PY","name": "乐享｜PY","type": 3,"api": "./py/FreeOK.py"},
+{"key": "初见影视","name": "初见｜PY","type": 3,"api": "./py/初见影视.py"},
+
 
 //网盘
 //{"name": "虎斑｜网盘","key": "hbWobg","type": 3,"api": "csp_WobgAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "hbWobg"},
@@ -50,7 +64,7 @@
 //音乐
 {"name": "橙子｜音乐","key": "Czyy","type": 3,"api": "csp_CzyyAmns","searchable": 1,"quickSearch": 1,"changeable": 0},
 {"name": "酷狗｜音乐","key": "KuGou","type": 3,"api": "csp_KuGouAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"genre": "music"},
-{"name": "酷听｜音乐","key": "Kuwo","type": 3,"api": "csp_KuwoAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"genre": "music"},
+{"name": "酷听｜音乐","key": "Kuwo","type": 3,"api": "csp_KuwoAmns","searchable": 0,"quickSearch": 1,"changeable": 1,"genre": "music"},
 
 //动漫
 {"name": "魔都｜动漫","key": "DMmodu","type": 3,"api": "csp_DMmoduAmns","searchable": 1,"quickSearch": 1,"changeable": 0},
@@ -59,7 +73,7 @@
 {"name": "青云｜动漫","key": "DMqingk","type": 3,"api": "csp_DMqingkAmns","searchable": 0,"quickSearch": 1,"changeable": 0},
 
 //短剧
-{"name": "盒马｜短剧","key": "Hema","type": 3,"api": "csp_HemaAmns","searchable": 1,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
+{"name": "盒马｜短剧","key": "Hema","type": 3,"api": "csp_HemaAmns","searchable": 0,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
 {"name": "围观｜短剧","key": "Wgdj","type": 3,"api": "csp_WgdjAmns","searchable": 0,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
 {"name": "星星｜短剧","key": "Xydj","type": 3,"api": "csp_XydjAmns","searchable": 0,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
 {"name": "喵喵｜短剧","key": "Qmdj","type": 3,"api": "csp_QmdjAmns","searchable": 0,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
