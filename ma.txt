@@ -40,18 +40,17 @@
 
 //PY
 {"key": "咕噜","name": "咕噜｜PY","type": 3,"api": "./py/咕噜.py"},
-{"key": "咕咕PY","name": "可可龟｜PY","type": 3,"api": "./js/咕噜电影.js","filterable": 1,"quickSearch": 1,"searchable": 1,"switchable": 1},
-{"key": "山楂PY","name": "山楂｜PY","type": 3,"api": "./py/山楂4K.py"},
-{"key": "橘汁4k","name": "橘汁｜PY","type": 3,"api": "./py/橘汁视频4K.py","searchable": 1,"changeable": 1,"quickSearch": 1,"filterable": 1},
-{"key": "猴子PY","name": "猴子｜PY","type": 3,"api": "./py/大马猴.py"},
-
-
+{"key": "咕咕PY","name": "可可龟｜JS","type": 3,"api": "./js/咕噜电影.js","filterable": 1,"quickSearch": 1,"searchable": 1,"switchable": 1},
 {"key": "咕噜PY","name": "咕噜咕噜｜PY","type": 3,"api": "./py/咕噜咕噜.py"},
-{"key": "懂片PY","name": "懂片｜PY","type": 3,"api": "./py/懂片帝.py"},
-{"key": "米诺PY","name": "米诺｜PY","type": 3,"api": "./py/米诺.py"},
 {"key": "SOTVLA","name": "瓦索｜PY","type": 3,"api": "./py/SOTVLA.py","searchable": 1,"quickSearch": 0,"filterable": 0,"ext": ""},
-{"key": "乐享PY","name": "乐享｜PY","type": 3,"api": "./py/FreeOK.py"},
-{"key": "初见影视","name": "初见｜PY","type": 3,"api": "./py/初见影视.py"},
+
+//{"key": "初见影视","name": "初见｜PY","type": 3,"api": "./py/初见影视.py"},
+//{"key": "橘汁4k","name": "橘汁｜PY","type": 3,"api": "./py/橘汁视频4K.py","searchable": 1,"changeable": 1,"quickSearch": 1,"filterable": 1},
+//{"key": "猴子PY","name": "猴子｜PY","type": 3,"api": "./py/大马猴.py"},
+//{"key": "山楂PY","name": "山楂｜PY","type": 3,"api": "./py/山楂4K.py"},
+//{"key": "懂片PY","name": "懂片｜PY","type": 3,"api": "./py/懂片帝.py"},
+//{"key": "米诺PY","name": "米诺｜PY","type": 3,"api": "./py/米诺.py"},
+//{"key": "乐享PY","name": "乐享｜PY","type": 3,"api": "./py/FreeOK.py"},
 
 
 //网盘
