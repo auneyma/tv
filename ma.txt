@@ -1,7 +1,7 @@
 //嗷呜 http://www.嗷呜.cc/tv
 
 {
-"spider": "./TVBox/aecdcf.png;md5;0b3724abbc756b8911bf54d285818b65",
+"spider": "./TVBox/64a50b.png;md5;3d645ecf0e8b21abf01c40f4f70d9df3",
 "danmaku": "http://127.0.0.1:2525/danmu?name={name}&epid={episode}",
 "wallpaper": "./W-.png",
 
