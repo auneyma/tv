@@ -6,43 +6,43 @@
 "wallpaper": "./W-.png",
 
 "sites": [
-{"name": "豆瓣｜推荐","key": "Douban","type": 3,"api": "csp_DoubanAmns","indexs": 1,"searchable": 0,"quickSearch": 0,"changeable": 0,"ext": "Douban"},
-{"name": "我的哔哩","key": "BiliHeji","type": 3,"api": "csp_BiliAmns","searchable": 1,"quickSearch": 1,"changeable": 0,"ext": {"home": "1","json": "https://file.icve.com.cn/file_doc/299/797/4AFC77E563EDEDB37F18BA6458610E16.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
-{"key": "直播订阅","name": "直播｜订阅","type":3,"searchable":0,"api":"./TVBox/lib/live2vod.js","style": {"type": "rect","ratio": 1.433},"ext":"./feimaolive.json"},
-{"name": "配置中心","key": "MyConfig","type": 3,"api": "csp_AAConfigAmns","searchable": 0,"quickSearch": 0,"changeable": 0},
-{"name": "资源中心","key": "MyAll","type": 3,"api": "csp_MyAllAmns","searchable": 0,"quickSearch": 0,"changeable": 0},
+{"name": "🔥豆瓣｜推荐","key": "Douban","type": 3,"api": "csp_DoubanAmns","indexs": 1,"searchable": 0,"quickSearch": 0,"changeable": 1,"ext": "Douban"},
+{"name": "🎉我的哔哩","key": "BiliHeji","type": 3,"api": "csp_BiliAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": {"home": "1","json": "https://file.icve.com.cn/file_doc/299/797/4AFC77E563EDEDB37F18BA6458610E16.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "📡直播｜订阅","key": "直播订阅","type":3,"searchable":0,"api":"./TVBox/lib/live2vod.js","style": {"type": "rect","ratio": 1.433},"ext":"./feimaolive.json"},
+{"name": "⚙配置中心","key": "MyConfig","type": 3,"api": "csp_AAConfigAmns","searchable": 0,"quickSearch": 0,"changeable": 0},
+{"name": "📂️资源中心","key": "MyAll","type": 3,"api": "csp_MyAllAmns","searchable": 0,"quickSearch": 0,"changeable": 0},
 
 //APP
-{"name": "师兄","key": "AppV7Dsx","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Dsx"},
-{"name": "浮舟","key": "AppV7Fz","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Fz"},
-{"name": "星野","key": "AppV7Xy","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xy"},
-{"name": "织锦","key": "AppV7Zjdr","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Zjdr"},
-{"name": "玄珠","key": "AppV7Xyz","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xyz"},
-{"name": "衔梦","key": "AppV7Xnm","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xnm"},
-{"name": "鸣泉｜4K","key": "AppV7Mtq","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Mtq"},
-{"name": "琳琅","key": "AppV7Llq","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Llq"},
-{"name": "衔石","key": "AppV7Xsz","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xsz"},
-{"name": "星海","key": "AppV7Xhr","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xhr"},
+{"name": "📦师兄","key": "AppV7Dsx","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Dsx"},
+{"name": "📦浮舟","key": "AppV7Fz","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Fz"},
+{"name": "📦星野","key": "AppV7Xy","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xy"},
+{"name": "📦织锦","key": "AppV7Zjdr","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Zjdr"},
+{"name": "📦玄珠","key": "AppV7Xyz","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xyz"},
+{"name": "📦衔梦","key": "AppV7Xnm","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xnm"},
+{"name": "📦鸣泉","key": "AppV7Mtq","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Mtq"},
+{"name": "📦琳琅","key": "AppV7Llq","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Llq"},
+{"name": "📦衔石","key": "AppV7Xsz","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xsz"},
+{"name": "📦星海","key": "AppV7Xhr","type": 3,"api": "csp_AppV7Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "AppV7Xhr"},
 
 //快速
-{"name": "热播","key": "Rbys","type": 3,"api": "csp_RbysAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Rbys"},
-{"name": "橘汁","key": "AppPtbJuzhi","type": 3,"api": "csp_AppPtbAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Juzhi"},
-{"name": "雪梨","key": "AppPtbXpguo","type": 3,"api": "csp_AppPtbAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Xpguo"},
-{"name": "梦栖｜4K","key": "AppMq","type": 3,"api": "csp_AppMqAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
-{"name": "杜北","key": "Dubk","type": 3,"api": "csp_DubkAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Dubk"},
+{"name": "🔆热播","key": "Rbys","type": 3,"api": "csp_RbysAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Rbys"},
+{"name": "🔆杜北","key": "Dubk","type": 3,"api": "csp_DubkAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Dubk"},
+{"name": "🍿橘汁","key": "AppPtbJuzhi","type": 3,"api": "csp_AppPtbAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Juzhi"},
+{"name": "🍿梦栖","key": "AppMq","type": 3,"api": "csp_AppMqAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
+{"name": "🔆雪梨","key": "AppPtbXpguo","type": 3,"api": "csp_AppPtbAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Xpguo"},
 
 //秒播
-{"name": "韩剧","key": "Hxq","type": 3,"api": "csp_HxqAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
-{"name": "瓜子","key": "Guazi","type": 3,"api": "csp_GuaziAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Guazi"},
-{"name": "金牌","key": "JinPai","type": 3,"api": "csp_JinPaiAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
-{"name": "厂长","key": "Czzy","type": 3,"api": "csp_CzzyAmns","searchable": 1,"quickSearch": 1,"changeable": 0,"ext": "Czzy"},
-{"name": "秋天","key": "NewGrV2","type": 3,"api": "csp_NewGrV2Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "NewGrV2"},
+{"name": "🛸厂长","key": "Czzy","type": 3,"api": "csp_CzzyAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Czzy"},
+{"name": "🚀韩剧","key": "Hxq","type": 3,"api": "csp_HxqAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
+{"name": "🚀瓜子","key": "Guazi","type": 3,"api": "csp_GuaziAmns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "Guazi"},
+{"name": "🚀金牌","key": "JinPai","type": 3,"api": "csp_JinPaiAmns","searchable": 1,"quickSearch": 1,"changeable": 1},
+{"name": "🚀冬天","key": "NewGrV2","type": 3,"api": "csp_NewGrV2Amns","searchable": 1,"quickSearch": 1,"changeable": 1,"ext": "NewGrV2"},
 
 //PY
-{"key": "咕噜","name": "咕噜｜PY","type": 3,"api": "./py/咕噜.py"},
-{"key": "咕咕PY","name": "可可龟｜JS","type": 3,"api": "./js/咕噜电影.js","filterable": 1,"quickSearch": 1,"searchable": 1,"switchable": 1},
-{"key": "咕噜PY","name": "咕噜咕噜｜PY","type": 3,"api": "./py/咕噜咕噜.py"},
-{"key": "SOTVLA","name": "瓦索｜PY","type": 3,"api": "./py/SOTVLA.py","searchable": 1,"quickSearch": 0,"filterable": 0,"ext": ""},
+{"key": "咕噜","name": "🔥咕噜｜PY","type": 3,"api": "./py/咕噜.py"},
+{"key": "咕咕PY","name": "🔥可可龟｜JS","type": 3,"api": "./js/咕噜电影.js","filterable": 1,"quickSearch": 1,"searchable": 1,"switchable": 1},
+{"key": "咕噜PY","name": "🔥咕噜咕噜｜PY","type": 3,"api": "./py/咕噜咕噜.py"},
+{"key": "SOTVLA","name": "🔥瓦索｜PY","type": 3,"api": "./py/SOTVLA.py","searchable": 1,"quickSearch": 0,"filterable": 0,"ext": ""},
 
 //{"key": "初见影视","name": "初见｜PY","type": 3,"api": "./py/初见影视.py"},
 //{"key": "橘汁4k","name": "橘汁｜PY","type": 3,"api": "./py/橘汁视频4K.py","searchable": 1,"changeable": 1,"quickSearch": 1,"filterable": 1},
@@ -80,14 +80,14 @@
 {"name": "拜拜｜短剧","key": "Bddj","type": 3,"api": "csp_BddjAmns","searchable": 0,"quickSearch": 1,"changeable": 0,"genre": "shortdrama"},
 
 //哔哩
-{"name": "歌曲｜Bili","key": "BiliGequ","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://cdn.waimaimingtang.com/file/images/bwc/20260527100843-9aefe070b5.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
-{"name": "戏曲｜Bili","key": "BiliXiqu","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://cdn.waimaimingtang.com/file/images/bwc/20260527100913-7601517540.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
-{"name": "少儿｜教育","key": "BiliSer","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://nos.netease.com/youdata-netease/public-utilUpload-7y79ukN4TsLcdydmg5TFRj.gz","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
-{"name": "小学｜教育","key": "BiliXxue","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://nos.netease.com/youdata-netease/public-utilUpload-4VMpA5z1erwuRYyDVSkc9T.gz","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
-{"name": "初中｜教育","key": "BiliCzong","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://file.icve.com.cn/file_doc/281/941/466EB55404EAB8AD6EC37A5F73444B27.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
-{"name": "高中｜教育","key": "BiliGzong","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://nos.netease.com/youdata-netease/public-utilUpload-vsfDQmE86Ei5LCTWJ2X6Nv.gz","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "🎉歌曲｜Bili","key": "BiliGequ","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://cdn.waimaimingtang.com/file/images/bwc/20260527100843-9aefe070b5.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "🎉戏曲｜Bili","key": "BiliXiqu","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://cdn.waimaimingtang.com/file/images/bwc/20260527100913-7601517540.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "📚少儿｜教育","key": "BiliSer","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://nos.netease.com/youdata-netease/public-utilUpload-7y79ukN4TsLcdydmg5TFRj.gz","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "📚小学｜教育","key": "BiliXxue","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://nos.netease.com/youdata-netease/public-utilUpload-4VMpA5z1erwuRYyDVSkc9T.gz","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "📚初中｜教育","key": "BiliCzong","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://file.icve.com.cn/file_doc/281/941/466EB55404EAB8AD6EC37A5F73444B27.aowu","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
+{"name": "📚高中｜教育","key": "BiliGzong","type": 3,"api": "csp_BiliAmns","searchable": 0,"quickSearch": 0,"changeable": 0,"ext": {"json": "https://nos.netease.com/youdata-netease/public-utilUpload-vsfDQmE86Ei5LCTWJ2X6Nv.gz","cookie": ""},"style": {"type": "rect","ratio": 1.433}},
 
-{"name": "推送｜播放","key": "push_agent","type": 3,"api": "csp_PushAmns","searchable": 0,"quickSearch": 0,"changeable": 0}
+{"name": "🛴推送｜播放","key": "push_agent","type": 3,"api": "csp_PushAmns","searchable": 0,"quickSearch": 0,"changeable": 0}
 ],
 
 "lives": [
